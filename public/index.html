@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Visitor Check-in</title>
+  <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+  <main class="card">
+    <h1>Welcome 👋</h1>
+    <p class="sub">Share a photo and it will appear on our screen.</p>
+
+    <form id="form" novalidate>
+      <label for="phone">Mobile number</label>
+      <input id="phone" name="phone" type="tel" inputmode="tel" autocomplete="tel" placeholder="98765 43210" required>
+      <p id="greeting" class="hint" aria-live="polite"></p>
+
+      <div id="nameRow">
+        <label for="name">Your name</label>
+        <input id="name" name="name" type="text" maxlength="60" autocomplete="name" placeholder="e.g. Krish Patel">
+      </div>
+
+      <label for="photos">Photos</label>
+      <input id="photos" name="photos" type="file" accept="image/*,.heic,.heif" multiple>
+      <p class="hint" id="limits"></p>
+
+      <label class="consent">
+        <input id="consent" type="checkbox">
+        <span>
+          I agree that my name and photos will be shown on the public display screen, and that my
+          earlier photos may be shown again when I visit next time. Photos are deleted automatically
+          after <strong id="retention">30 days</strong>, or sooner if I ask the owner. My number is used only to recognise me.
+        </span>
+      </label>
+
+      <button id="submit" type="submit">Upload &amp; show on screen</button>
+      <p id="error" class="error" role="alert"></p>
+    </form>
+
+    <ul id="files" class="files"></ul>
+    <p id="done" class="success" hidden>All done! Look at the screen 🎉</p>
+  </main>
+  <script src="/js/visitor.js"></script>
+</body>
+</html>

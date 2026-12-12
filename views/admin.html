@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Admin - Visitors</title>
+  <style>
+    body { font-family:system-ui,sans-serif; margin:0; padding:20px; background:#f1f5f9; color:#0f172a; }
+    h1 { margin-top:0; } .row { background:#fff; border-radius:12px; padding:14px; margin-bottom:14px; box-shadow:0 1px 3px rgba(0,0,0,.1); }
+    .head { display:flex; justify-content:space-between; align-items:center; gap:10px; flex-wrap:wrap; }
+    .meta { color:#64748b; font-size:.85rem; }
+    .thumbs { display:flex; gap:10px; flex-wrap:wrap; margin-top:10px; }
+    .thumb { position:relative; } .thumb img { width:120px; height:120px; object-fit:cover; border-radius:8px; display:block; }
+    .thumb button { position:absolute; top:4px; right:4px; }
+    button { cursor:pointer; border:0; border-radius:6px; padding:6px 10px; background:#dc2626; color:#fff; }
+    #qr { float:right; width:140px; background:#fff; padding:6px; border-radius:8px; }
+  </style>
+</head>
+<body>
+  <img id="qr" src="/qr.png" alt="Gate QR code">
+  <h1>Visitors</h1>
+  <p class="meta">Photos you delete here disappear from the replay immediately. Deleting a visitor removes all their photos and data.</p>
+  <div id="list">Loading...</div>
+  <script src="/js/admin.js"></script>
+</body>
+</html>
