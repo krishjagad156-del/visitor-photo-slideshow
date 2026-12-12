@@ -1,0 +1,28 @@
+{
+  "name": "visitor-photo-slideshow",
+  "version": "1.0.0",
+  "description": "Visitors check in by QR code, upload photos, and the photos play instantly in a slideshow on a TV/display. Returning visitors get their earlier photos replayed.",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js",
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=22.5"
+  },
+  "license": "MIT",
+  "dependencies": {
+    "dotenv": "^16.4.5",
+    "express": "^4.19.2",
+    "express-rate-limit": "^7.4.0",
+    "heic-convert": "^2.1.0",
+    "helmet": "^7.1.0",
+    "multer": "^1.4.5-lts.1",
+    "qrcode": "^1.5.4",
+    "sharp": "^0.33.5"
+  },
+  "devDependencies": {
+    "supertest": "^7.0.0"
+  }
+}
